@@ -1016,11 +1016,13 @@
         "rated_on": "2026-11-01",
         "note": "Familiar object, excellent visible mechanism and direct current-manufacturer evidence; luxury positioning narrows the survival claim."
       },
-      "image_alt": "Original monochrome engraving of an open mechanical cylinder music box with its pinned cylinder, steel comb and spring mechanism visible.",
+      "image_alt": "Artistic reconstruction of an open mechanical cylinder music box with pinned cylinder and steel comb.",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/mechanical-music-boxes-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/mechanical-music-boxes-master-2x1.jpg",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/mechanical-music-boxes.jpg",
-      "exhibit": "030"
+      "exhibit": "030",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/mechanical-music-boxes-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/mechanical-music-boxes-portrait.jpg"
     },
     {
       "id": "typewriters",

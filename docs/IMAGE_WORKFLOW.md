@@ -1,5 +1,9 @@
 # Image workflow
 
+## 29 November 2026 — Mechanical Music Boxes Frame artwork
+
+See the [artwork record](FRAME_ART_MECHANICAL_MUSIC_BOXES_2026-11-29.md) for source verification, generation prompts and both colour exports.
+
 ## 28 November 2026 — Vinyl Records Frame artwork
 
 See the [artwork record](FRAME_ART_VINYL_RECORDS_2026-11-28.md) for source verification, generation prompts and both colour exports.
