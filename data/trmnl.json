@@ -798,7 +798,9 @@
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/nixie-tubes-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/nixie-tubes-master-2x1.jpg",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/nixie-tubes.jpg",
-      "image_alt": "Interpretive monochrome illustration of three newly made numeric cold-cathode display tubes on a glassworking workshop bench."
+      "image_alt": "Artistic reconstruction of three numeric Nixie tubes with layered wire numerals on an imagined workshop plinth.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/nixie-tubes-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/nixie-tubes-portrait.jpg"
     },
     {
       "id": "tuatara",
