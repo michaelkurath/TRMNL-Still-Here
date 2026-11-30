@@ -1,5 +1,9 @@
 # Image workflow
 
+## 30 November 2026 — Nixie Tubes Frame artwork
+
+See the [artwork record](FRAME_ART_NIXIE_TUBES_2026-11-30.md) for source verification, generation prompts and both colour exports.
+
 ## 29 November 2026 — Mechanical Music Boxes Frame artwork
 
 See the [artwork record](FRAME_ART_MECHANICAL_MUSIC_BOXES_2026-11-29.md) for source verification, generation prompts and both colour exports.
