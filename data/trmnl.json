@@ -1448,7 +1448,7 @@
         "note": "Immediately recognisable pen and nib, current maker evidence and repair support; a quieter survival story than discontinued technologies."
       },
       "exhibit": "039",
-      "image_alt": "Original monochrome engraving of a generic uncapped fountain pen with complete nib, separate cap and closed ink bottle.",
+      "image_alt": "Artistic reconstruction of a generic uncapped fountain pen with complete nib, separate cap and closed ink bottle.",
       "sources": [
         {
           "name": "Pelikan — repair service",
@@ -1463,7 +1463,9 @@
       ],
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/fountain-pens.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/fountain-pens-master-2x1.jpg",
-      "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/fountain-pens-standard-4x3.jpg"
+      "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/fountain-pens-standard-4x3.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/fountain-pens-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/fountain-pens-portrait.jpg"
     },
     {
       "id": "hand-operated-sewing-machines",

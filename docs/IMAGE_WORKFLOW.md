@@ -1,5 +1,9 @@
 # Image workflow
 
+## 2 December 2026 — Fountain Pens Frame artwork
+
+See the [artwork record](FRAME_ART_FOUNTAIN_PENS_2026-12-02.md) for source verification, generation prompts and both colour exports.
+
 ## 1 December 2026 — Pipe Organs Frame artwork
 
 See the [artwork record](FRAME_ART_PIPE_ORGANS_2026-12-01.md) for source verification, generation prompts and both colour exports.
