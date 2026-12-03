@@ -1,5 +1,9 @@
 # Image workflow
 
+## 3 December 2026 — British Semaphore Signals Frame artwork
+
+See the [artwork record](FRAME_ART_BRITISH_SEMAPHORE_SIGNALS_2026-12-03.md) for source verification, generation prompts and both colour exports.
+
 ## 2 December 2026 — Fountain Pens Frame artwork
 
 See the [artwork record](FRAME_ART_FOUNTAIN_PENS_2026-12-02.md) for source verification, generation prompts and both colour exports.

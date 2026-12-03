@@ -976,10 +976,12 @@
         "note": "Highly legible railway silhouette and direct current-operator evidence; recognition is regionally uneven and the survival story is evolutionary rather than a dramatic revival."
       },
       "exhibit": "029",
-      "image_alt": "Original interpretive monochrome engraving of an operational British semaphore signal beside railway tracks and a signal box.",
+      "image_alt": "Artistic reconstruction of British mechanical semaphore signalling, a type still in use; not a surveyed installation.",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/british-semaphore-signals-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/british-semaphore-signals-master-2x1.jpg",
-      "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/british-semaphore-signals.jpg"
+      "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/british-semaphore-signals.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/british-semaphore-signals-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/british-semaphore-signals-portrait.jpg"
     },
     {
       "id": "mechanical-music-boxes",
