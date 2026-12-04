@@ -1617,11 +1617,13 @@
         "rated_on": "2026-11-15",
         "note": "Distinctive straw backs and direct workshop evidence; less familiar outside Orkney."
       },
-      "image_alt": "Original monochrome engraving of a hooded Orkney chair with a stitched straw back.",
+      "image_alt": "Artistic reconstruction of a traditional hooded Orkney chair with hand-stitched straw coils and a wooden frame in an imagined workshop.",
       "exhibit": "043",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/orkney-chair-making.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/orkney-chair-making-master-2x1.jpg",
-      "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/orkney-chair-making-standard-4x3.jpg"
+      "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/orkney-chair-making-standard-4x3.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/orkney-chair-making-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/orkney-chair-making-portrait.jpg"
     }
   ]
 }
