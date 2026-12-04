@@ -1,5 +1,9 @@
 # Image workflow
 
+## 4 December 2026 — Orkney Chair Making Frame artwork
+
+See the [artwork record](FRAME_ART_ORKNEY_CHAIR_MAKING_2026-12-04.md) for source verification, generation prompts and both colour exports.
+
 ## 3 December 2026 — British Semaphore Signals Frame artwork
 
 See the [artwork record](FRAME_ART_BRITISH_SEMAPHORE_SIGNALS_2026-12-03.md) for source verification, generation prompts and both colour exports.
