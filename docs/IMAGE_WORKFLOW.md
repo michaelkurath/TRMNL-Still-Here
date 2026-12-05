@@ -237,3 +237,5 @@ Exports are `pagers-master-2x1.jpg` (1600×800), `pagers-standard-4x3.jpg` (1067
 ## 30 October 2026 — THE TAKAHĒ
 
 Original built-in monochrome artwork. Full prompt and exports: [image record](IMAGE_UPDATE_2026-10-30.md). Inspect all 12 device layouts before merge.
+
+- 2026-12-05 · [drive-in-movie-theaters Frame artwork and prompts](FRAME_ART_DRIVE_IN_MOVIE_THEATERS_2026-12-05.md)
