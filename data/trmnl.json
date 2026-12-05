@@ -1204,11 +1204,13 @@
         "rated_on": "2026-11-05",
         "note": "Strong current operator evidence and an iconic screen-and-car silhouette; the format survives as a geographically limited specialist experience."
       },
-      "image_alt": "Original monochrome engraving of two cars facing a large outdoor drive-in cinema screen.",
+      "image_alt": "Artistic reconstruction of parked cars facing an outdoor cinema screen.",
       "exhibit": "034",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/drive-in-movie-theaters.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/drive-in-movie-theaters-standard-4x3.jpg",
-      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/drive-in-movie-theaters-master-2x1.jpg"
+      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/drive-in-movie-theaters-master-2x1.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/drive-in-movie-theaters-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/drive-in-movie-theaters-portrait.jpg"
     },
     {
       "id": "soroban-abacuses",
