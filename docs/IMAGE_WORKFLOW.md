@@ -239,3 +239,5 @@ Exports are `pagers-master-2x1.jpg` (1600×800), `pagers-standard-4x3.jpg` (1067
 Original built-in monochrome artwork. Full prompt and exports: [image record](IMAGE_UPDATE_2026-10-30.md). Inspect all 12 device layouts before merge.
 
 - 2026-12-05 · [drive-in-movie-theaters Frame artwork and prompts](FRAME_ART_DRIVE_IN_MOVIE_THEATERS_2026-12-05.md)
+
+- 2026-12-06 · [san-francisco-trolleybuses Frame artwork and prompts](FRAME_ART_SAN_FRANCISCO_TROLLEYBUSES_2026-12-06.md)
