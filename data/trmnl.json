@@ -1114,11 +1114,13 @@
           "supports": "Schedules replacement trolleybus procurement and deployment in revenue service."
         }
       ],
-      "image_alt": "Original monochrome engraving of a complete modern trolleybus climbing a San Francisco hill with both trolley poles connected to paired wires.",
+      "image_alt": "Artistic reconstruction of a San Francisco trolleybus climbing beneath overhead wires.",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/san-francisco-trolleybuses-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/san-francisco-trolleybuses-master-2x1.jpg",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/san-francisco-trolleybuses.jpg",
-      "exhibit": "032"
+      "exhibit": "032",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/san-francisco-trolleybuses-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/san-francisco-trolleybuses-portrait.jpg"
     },
     {
       "id": "pneumatic-tube-systems",
