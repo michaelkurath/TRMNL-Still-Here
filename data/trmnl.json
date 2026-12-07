@@ -262,10 +262,12 @@
       "verified_on": "2026-10-12",
       "verified_year": "2026",
       "exhibit": "012",
-      "image_alt": "Interpretive monochrome illustration of a modern dot-matrix printer feeding continuous multipart forms in a logistics workspace.",
+      "image_alt": "Artistic reconstruction of An impact printer feeding continuous sprocket-edge paper.",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/dot-matrix-printers.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/dot-matrix-printers-standard-4x3.jpg",
-      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/dot-matrix-printers-master-2x1.jpg"
+      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/dot-matrix-printers-master-2x1.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/dot-matrix-printers-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/dot-matrix-printers-portrait.jpg"
     },
     {
       "id": "photographic-film",
