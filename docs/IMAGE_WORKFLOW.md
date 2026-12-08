@@ -243,3 +243,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-06 · [san-francisco-trolleybuses Frame artwork and prompts](FRAME_ART_SAN_FRANCISCO_TROLLEYBUSES_2026-12-06.md)
 
 - 2026-12-07 · [dot-matrix-printers Frame artwork and prompts](FRAME_ART_DOT_MATRIX_PRINTERS_2026-12-07.md)
+
+- 2026-12-08 · [photographic-film Frame artwork and prompts](FRAME_ART_PHOTOGRAPHIC_FILM_2026-12-08.md)
