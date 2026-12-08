@@ -302,10 +302,12 @@
         "note": "Current manufacturer documentation supports ongoing 35mm, roll and sheet-film availability; original unbranded darkroom artwork passed all device layouts."
       },
       "exhibit": "013",
-      "image_alt": "Interpretive monochrome illustration of 35mm and medium-format film with developing equipment in a modern darkroom.",
+      "image_alt": "Artistic reconstruction of A film camera with 35 mm and roll film on a tabletop.",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/photographic-film.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/photographic-film-standard-4x3.jpg",
-      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/photographic-film-master-2x1.jpg"
+      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/photographic-film-master-2x1.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/photographic-film-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/photographic-film-portrait.jpg"
     },
     {
       "id": "ps-waverley",
