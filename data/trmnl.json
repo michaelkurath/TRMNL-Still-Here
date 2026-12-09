@@ -1268,10 +1268,12 @@
         "final_approval": "approved"
       },
       "exhibit": "035",
-      "image_alt": "Monochrome engraving of a Japanese soroban with one upper and four lower beads on each rod.",
+      "image_alt": "Artistic reconstruction of A wooden Japanese soroban with rows of tan beads.",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/soroban-abacuses.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/soroban-abacuses-standard-4x3.jpg",
-      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/soroban-abacuses-master-2x1.jpg"
+      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/soroban-abacuses-master-2x1.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/soroban-abacuses-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/soroban-abacuses-portrait.jpg"
     },
     {
       "id": "whitby-jet-working",
