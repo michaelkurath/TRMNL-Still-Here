@@ -1320,10 +1320,12 @@
         "final_approval": "approved"
       },
       "exhibit": "036",
-      "image_alt": "Original monochrome engraving of a polishing wheel, rough jet, polished black beads and a carved pendant.",
+      "image_alt": "Artistic reconstruction of Raw Whitby jet, a polished cabochon, jewellery and lapidary tools.",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/whitby-jet-working.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/whitby-jet-working-standard-4x3.jpg",
-      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/whitby-jet-working-master-2x1.jpg"
+      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/whitby-jet-working-master-2x1.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/whitby-jet-working-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/whitby-jet-working-portrait.jpg"
     },
     {
       "id": "atlantic-horseshoe-crab",
