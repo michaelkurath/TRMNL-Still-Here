@@ -1554,10 +1554,12 @@
         "note": "Current maker evidence and a clear frame-mounted form distinguish it from generic mini-pumps."
       },
       "exhibit": "041",
-      "image_alt": "Original monochrome illustration of a full-length bicycle hand pump mounted beneath a road-bike top tube.",
+      "image_alt": "Artistic reconstruction of a bicycle hand pump mounted under the top tube.",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/bicycle-frame-pumps.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/bicycle-frame-pumps-master-2x1.jpg",
-      "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/bicycle-frame-pumps-standard-4x3.jpg"
+      "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/bicycle-frame-pumps-standard-4x3.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/bicycle-frame-pumps-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/bicycle-frame-pumps-portrait.jpg"
     },
     {
       "id": "queen-mary-2-crossings",
