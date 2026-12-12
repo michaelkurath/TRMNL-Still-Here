@@ -251,3 +251,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-10 · [whitby-jet-working Frame artwork and prompts](FRAME_ART_WHITBY_JET_WORKING_2026-12-10.md)
 
 - 2026-12-11 · [mechanical-watches Frame artwork and prompts](FRAME_ART_MECHANICAL_WATCHES_2026-12-11.md)
+
+- 2026-12-12 · [bicycle-frame-pumps Frame artwork and prompts](FRAME_ART_BICYCLE_FRAME_PUMPS_2026-12-12.md)
