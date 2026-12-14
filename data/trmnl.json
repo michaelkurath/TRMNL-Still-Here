@@ -1521,7 +1521,9 @@
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/hand-operated-sewing-machines.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/hand-operated-sewing-machines-master-2x1.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/hand-operated-sewing-machines-standard-4x3.jpg",
-      "image_alt": "Monochrome engraving of an unbranded straight-stitch sewing machine with a spoked flywheel and hand crank."
+      "image_alt": "Artistic reconstruction of a hand-crank sewing machine with a spoked flywheel and wooden base.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/hand-operated-sewing-machines-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/hand-operated-sewing-machines-portrait.jpg"
     },
     {
       "id": "bicycle-frame-pumps",
