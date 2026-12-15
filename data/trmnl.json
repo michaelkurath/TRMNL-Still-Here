@@ -422,10 +422,12 @@
         "note": "Current operator scheduling and service details establish active operation; the original artwork passed both responsive exports and device-layout review."
       },
       "exhibit": "016",
-      "image_alt": "Interpretive monochrome illustration of a contemporary bookmobile serving readers at a community stop.",
+      "image_alt": "Artistic reconstruction of a bookmobile with open doors and visible shelves of books.",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/bookmobiles.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/bookmobiles-standard-4x3.jpg",
-      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/bookmobiles-master-2x1.jpg"
+      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/bookmobiles-master-2x1.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/bookmobiles-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/bookmobiles-portrait.jpg"
     },
     {
       "id": "pagers",

@@ -257,3 +257,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-13 · [san-francisco-cable-cars Frame artwork and prompts](FRAME_ART_SAN_FRANCISCO_CABLE_CARS_2026-12-13.md)
 
 - 2026-12-14 · [hand-operated-sewing-machines Frame artwork and prompts](FRAME_ART_HAND_OPERATED_SEWING_MACHINES_2026-12-14.md)
+
+- 2026-12-15 · [bookmobiles Frame artwork and prompts](FRAME_ART_BOOKMOBILES_2026-12-15.md)
