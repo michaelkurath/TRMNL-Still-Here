@@ -259,3 +259,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-14 · [hand-operated-sewing-machines Frame artwork and prompts](FRAME_ART_HAND_OPERATED_SEWING_MACHINES_2026-12-14.md)
 
 - 2026-12-15 · [bookmobiles Frame artwork and prompts](FRAME_ART_BOOKMOBILES_2026-12-15.md)
+
+- 2026-12-16 · [swiss-teletext Frame artwork and prompts](FRAME_ART_SWISS_TELETEXT_2026-12-16.md)
