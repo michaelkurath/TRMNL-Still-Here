@@ -673,7 +673,9 @@
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/vacuum-tubes-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/vacuum-tubes-master-2x1.jpg",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/vacuum-tubes.jpg",
-      "image_alt": "Interpretive monochrome illustration of three glowing vacuum tubes on an audio-amplifier chassis in an electronics workshop."
+      "image_alt": "Artistic reconstruction of glowing glass audio vacuum tubes on an amplifier.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/vacuum-tubes-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/vacuum-tubes-portrait.jpg"
     },
     {
       "id": "amateur-radio",
