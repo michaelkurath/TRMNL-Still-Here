@@ -597,7 +597,9 @@
           "supports": "Recent municipal confirmation that paternoster rides remain part of city hall visits."
         }
       ],
-      "image_alt": "Interpretive monochrome illustration of adjacent open wooden paternoster cabins passing a civic-office landing."
+      "image_alt": "Artistic reconstruction of two adjacent wooden paternoster cabins at a city hall landing.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/stuttgart-paternosters-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/stuttgart-paternosters-portrait.jpg"
     },
     {
       "id": "magnetic-data-tape",

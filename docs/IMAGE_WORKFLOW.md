@@ -263,3 +263,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-16 · [swiss-teletext Frame artwork and prompts](FRAME_ART_SWISS_TELETEXT_2026-12-16.md)
 
 - 2026-12-17 · [vacuum-tubes Frame artwork and prompts](FRAME_ART_VACUUM_TUBES_2026-12-17.md)
+
+- 2026-12-18 · [stuttgart-paternosters Frame artwork and prompts](FRAME_ART_STUTTGART_PATERNOSTERS_2026-12-18.md)
