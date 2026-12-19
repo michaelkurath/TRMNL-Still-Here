@@ -172,10 +172,12 @@
       "verified_on": "2026-10-09",
       "verified_year": "2026",
       "exhibit": "008",
-      "image_alt": "Interpretive monochrome illustration of a pneumatic transport capsule and receiving station",
+      "image_alt": "Artistic reconstruction of a hospital pneumatic tube carrier beside a receiving station.",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/hospital-pneumatic-tubes.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/hospital-pneumatic-tubes-standard-4x3.jpg",
-      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/hospital-pneumatic-tubes-master-2x1.jpg"
+      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/hospital-pneumatic-tubes-master-2x1.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/hospital-pneumatic-tubes-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/hospital-pneumatic-tubes-portrait.jpg"
     },
     {
       "id": "brienz-rothorn-bahn",
