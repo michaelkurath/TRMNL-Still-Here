@@ -58,13 +58,15 @@
       "source_name": "Bend Blockbuster",
       "source_url": "https://bendblockbuster.com/",
       "note": "The claim concerns the remaining Blockbuster rental store, not every business using the name. Reuses GOODBYE artwork as an interpretive video-store scene; it is not a documentary image of the Bend premises.",
-      "image_alt": "Interpretive monochrome illustration of a video rental store",
+      "image_alt": "Artistic reconstruction of a Blockbuster video rental storefront.",
       "exhibit": "003",
       "verified_on": "2026-10-07",
       "verified_year": "2026",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/last-blockbuster.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/last-blockbuster-standard-4x3.jpg",
-      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/last-blockbuster-master-2x1.jpg"
+      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/last-blockbuster-master-2x1.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/last-blockbuster-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/last-blockbuster-portrait.jpg"
     },
     {
       "id": "london-gas-lamps",
