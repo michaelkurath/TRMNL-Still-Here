@@ -271,3 +271,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-20 · [typewriters Frame artwork and prompts](FRAME_ART_TYPEWRITERS_2026-12-20.md)
 
 - 2026-12-21 · [last-blockbuster Frame artwork and prompts](FRAME_ART_LAST_BLOCKBUSTER_2026-12-21.md)
+
+- 2026-12-22 · [magnetic-data-tape Frame artwork and prompts](FRAME_ART_MAGNETIC_DATA_TAPE_2026-12-22.md)
