@@ -466,10 +466,12 @@
         "note": "Current operator and support pages establish active physical-pager service; the original hospital illustration passed responsive crop and device-layout review."
       },
       "exhibit": "017",
-      "image_alt": "Interpretive monochrome close-up of a physical alphanumeric pager clipped to medical scrubs in a modern hospital.",
+      "image_alt": "Artistic reconstruction of an alphanumeric pager clipped to a pocket of medical scrubs.",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/pagers.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/pagers-standard-4x3.jpg",
-      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/pagers-master-2x1.jpg"
+      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/pagers-master-2x1.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/pagers-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/pagers-portrait.jpg"
     },
     {
       "id": "swiss-teletext",
