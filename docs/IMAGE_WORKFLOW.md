@@ -275,3 +275,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-22 · [magnetic-data-tape Frame artwork and prompts](FRAME_ART_MAGNETIC_DATA_TAPE_2026-12-22.md)
 
 - 2026-12-23 · [pagers Frame artwork and prompts](FRAME_ART_PAGERS_2026-12-23.md)
+
+- 2026-12-24 · [morse-code Frame artwork and prompts](FRAME_ART_MORSE_CODE_2026-12-24.md)

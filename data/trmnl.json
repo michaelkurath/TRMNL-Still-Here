@@ -153,10 +153,12 @@
       "verified_on": "2026-10-08",
       "verified_year": "2026",
       "exhibit": "007",
-      "image_alt": "Monochrome straight Morse key connected to an amateur-radio transceiver beside headphones.",
+      "image_alt": "Artistic reconstruction of a Morse key beside an amateur radio transceiver.",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/morse-code-standard-4x3.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/morse-code-standard-4x3.jpg",
-      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/morse-code-master-2x1.jpg"
+      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/morse-code-master-2x1.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/morse-code-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/morse-code-portrait.jpg"
     },
     {
       "id": "hospital-pneumatic-tubes",
