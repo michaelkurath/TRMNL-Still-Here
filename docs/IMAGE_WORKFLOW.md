@@ -277,3 +277,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-23 · [pagers Frame artwork and prompts](FRAME_ART_PAGERS_2026-12-23.md)
 
 - 2026-12-24 · [morse-code Frame artwork and prompts](FRAME_ART_MORSE_CODE_2026-12-24.md)
+
+- 2026-12-25 · [fax Frame artwork and prompts](FRAME_ART_FAX_2026-12-25.md)
