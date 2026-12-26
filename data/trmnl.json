@@ -37,13 +37,15 @@
       "source_name": "IBM",
       "source_url": "https://www.ibm.com/think/topics/cobol",
       "note": "1959 marks the CODASYL initiative; the first language version followed in 1960. No global transaction percentages are claimed. The illustration represents continuity, not current hardware requirements.",
-      "image_alt": "Interpretive monochrome illustration of a computer terminal and mainframe cabinets",
+      "image_alt": "Artistic reconstruction of a computer terminal and mainframe cabinets.",
       "exhibit": "002",
       "verified_on": "2026-10-07",
       "verified_year": "2026",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/cobol.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/cobol-standard-4x3.jpg",
-      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/cobol-master-2x1.jpg"
+      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/cobol-master-2x1.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/cobol-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/cobol-portrait.jpg"
     },
     {
       "id": "last-blockbuster",
