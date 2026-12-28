@@ -283,3 +283,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-26 · [cobol Frame artwork and prompts](FRAME_ART_COBOL_2026-12-26.md)
 
 - 2026-12-27 · [amateur-radio Frame artwork and prompts](FRAME_ART_AMATEUR_RADIO_2026-12-27.md)
+
+- 2026-12-28 · [pneumatic-tube-systems Frame artwork and prompts](FRAME_ART_PNEUMATIC_TUBE_SYSTEMS_2026-12-28.md)

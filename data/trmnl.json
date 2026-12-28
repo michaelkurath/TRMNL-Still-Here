@@ -1193,11 +1193,13 @@
           "supports": "Documents current software releases, patches and hardware/firmware maintenance through 2026."
         }
       ],
-      "image_alt": "Original monochrome technical engraving of a generic hospital pneumatic tube station, visible tube bend and complete cylindrical carrier.",
+      "image_alt": "Artistic reconstruction of a hospital pneumatic tube station with a curved pipe and a cylindrical carrier.",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/pneumatic-tube-systems-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/responsive-v2/pneumatic-tube-systems-master-2x1.jpg",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/pneumatic-tube-systems.jpg",
-      "exhibit": "033"
+      "exhibit": "033",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/pneumatic-tube-systems-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Still-Here/main/assets/exhibits/frame/pneumatic-tube-systems-portrait.jpg"
     },
     {
       "id": "drive-in-movie-theaters",
