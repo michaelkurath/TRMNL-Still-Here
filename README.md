@@ -6,6 +6,16 @@ A quiet museum of species, technologies, and places people assume have disappear
 
 Adapted from [Michael Kurath’s GOODBYE](https://github.com/michaelkurath/TRMNL-Goodbye) at commit `63f7b5d59b2be6b096d42b41b78929d9d8e20621`. The established Framework 3.3.1 layouts, catalogue structure, Saved State rotation, candidate review system, and companion website are reused.
 
+## The museum collection
+
+[Install STILL HERE on TRMNL](https://trmnl.com/recipes/still-here-498915) · [Explore the companion website](https://michaelkurath.github.io/TRMNL-Still-Here/)
+
+Discover the other independently installable recipes in the same illustrated museum collection:
+
+- [GOODBYE](https://trmnl.com/recipes/goodbye-467205) — Things we have lost.
+- [NEVER BUILT](https://trmnl.com/recipes/never-built-498879) — Futures that never happened.
+- [BUILT](https://trmnl.com/recipes/built-543792) — How engineering made landmarks real.
+
 ## Choose exhibits
 
 Set **Exhibit rotation** to **My Selection** and open **Choose exhibits**. Copy your selection from the catalogue picker and paste it into **My exhibits**. A single title stays on screen. Several titles use the normal refresh and rotation rules. Your selection can span categories. **Full Collection** is the default, and it also applies when no selected titles are available. Choose **Frame** under **Display edition** to use **My Frame exhibits**, which lists exhibits with both colour orientations. The companion website marks those titles as Frame-ready.
@@ -43,7 +53,7 @@ The existing Still Here plugin (`498915`) can sync this repository’s `src` fol
 - Category: `all`, `technology`, `internet`, `transport`, `nature`, `everyday`
 - Refresh: 15 minutes
 
-A public recipe URL will be added after the recipe is published. This repository does not imply that a recipe is already published.
+The published [STILL HERE recipe](https://trmnl.com/recipes/still-here-498915) can be installed directly from the TRMNL catalogue.
 
 ## Selection
 
