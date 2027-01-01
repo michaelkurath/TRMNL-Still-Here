@@ -18,8 +18,12 @@ custom_fields:
   field_type: author_bio
   name: About STILL HERE
   category: custom,education
-  description: A museum of species, technologies, and places that unexpectedly survive.
+  description: >-
+    A quiet museum of species, technologies, and places that unexpectedly survive. Each exhibit tells a small, surprising story about something we might have assumed was lost, and explains why it survives and where it can still be found. Sources accompany every story, while original interpretive illustrations provide a distinctive museum-label presentation rather than documentary photographs. Choose the full collection, a category, or your own selection of exhibits with the catalogue picker. The saved rotation avoids repeating exhibits until the selected pool has cycled. Classic layouts support OG and X; the growing Frame collection adds separately composed portrait and landscape colour artwork with optional captions.
+    <br><br>Explore the related museums by Michael Kurath:
+    <a href="https://trmnl.com/recipes/goodbye-467205">GOODBYE</a> (things we have lost); <a href="https://trmnl.com/recipes/never-built-498879">NEVER BUILT</a> (futures that never happened); <a href="https://trmnl.com/recipes/built-543792">BUILT</a> (how engineering made landmarks real).
   github_url: https://github.com/michaelkurath/TRMNL-Still-Here
+  learn_more_url: https://michaelkurath.github.io/TRMNL-Still-Here/
 - keyname: category
   name: Category
   field_type: select
